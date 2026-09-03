@@ -1,0 +1,11 @@
+Developed and enhanced healthcare web applications using Liferay DXP, Java, and Spring Boot, delivering scalable and reliable solutions aligned with business requirements.
+
+  Analyzed functional requirements and converted them into effective technical implementations, ensuring successful delivery of client-requested features.
+
+  Investigated and resolved application defects, enhancing system stability and ensuring a seamless user experience.
+
+  Optimized existing code and application workflows, resulting in improved performance, maintainability, and efficiency.
+
+  Conducted unit testing, debugging, and validation activities to ensure application reliability and adherence to quality standards.
+
+  Supported all stages of the Software Development Life Cycle (SDLC), including requirement analysis, development, testing, deployment, and production support.
